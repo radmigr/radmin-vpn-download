@@ -1,5 +1,9 @@
 # Radmin VPN 2.1.4952.2 Download for Windows 10/11 — Free Virtual LAN
 
+![version](https://img.shields.io/badge/version-2.1.4952.2-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-52.8_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 Radmin VPN turns a set of computers into one flat local network over the internet. Each machine joins a network by name and password, gets an address from the 26.0.0.0 range, and behaves as if the others sat on the same switch: file sharing, RDP, SMB, game LAN modes and IP cameras all work without port forwarding. Traffic is tunnelled through relay and peer connections, so no router configuration is needed on either side.
 
 The client installs a virtual network adapter and a background service. The adapter carries the 26.x address and a route for the whole range, while the service keeps the tunnel alive, reconnects after a reboot and maintains the peer list. When two peers can reach each other directly the traffic goes peer to peer; behind symmetric NAT or a restrictive firewall it falls back to a relay, which is slower but still works. Sessions are encrypted with AES-256 inside the virtual network.
@@ -17,14 +21,6 @@ The client installs a virtual network adapter and a background service. The adap
 | **Architecture** | x64 / x86 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Freeware |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **Radmin VPN 2.1.4952.2** | 52.8 MB | [Download](https://download.radmin-vpn.com/download/files/Radmin_VPN_2.1.4952.2.exe) |
-
-Downloading from that address returns the setup file described above, with no extra bundle attached.
 
 ## Works with
 
