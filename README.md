@@ -9,7 +9,7 @@ Radmin VPN turns a set of computers into one flat local network over the interne
 The client installs a virtual network adapter and a background service. The adapter carries the 26.x address and a route for the whole range, while the service keeps the tunnel alive, reconnects after a reboot and maintains the peer list. When two peers can reach each other directly the traffic goes peer to peer; behind symmetric NAT or a restrictive firewall it falls back to a relay, which is slower but still works. Sessions are encrypted with AES-256 inside the virtual network.
 
 <p align="center">
-  <a href="https://github.com/radcisel/RadminVPN/releases/tag/v2.1.4952.2">
+  <a href="https://github.com/raddrift/RadminVPN/releases/tag/v2.1.4952.2">
     <img src="https://img.shields.io/badge/DOWNLOAD-Radmin_VPN_2.1.4952.2-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Radmin VPN">
   </a>
 </p>
